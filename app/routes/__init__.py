@@ -1,0 +1,1 @@
+# This file initializes the routes package. It can be used to define and export the application's route handlers.
